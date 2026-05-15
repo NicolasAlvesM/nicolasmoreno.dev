@@ -52,6 +52,8 @@
   <!-- Performance: fonts + LCP image preload -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="preload" as="image" type="image/webp" href="public/profile.webp" fetchpriority="high">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
 
@@ -59,6 +61,7 @@
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -70,7 +73,15 @@
       "jobTitle": "Software Engineer",
       "url": "https://nicolasmoreno.dev/",
       "description": "Software Engineer Senior com experiência em Golang, NestJS, NodeJS, TypeScript, React e Docker.",
-      "image": "https://nicolasmoreno.dev/public/profile.webp",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://nicolasmoreno.dev/public/profile.webp",
+        "contentUrl": "https://nicolasmoreno.dev/public/profile.webp",
+        "width": 207,
+        "height": 207,
+        "caption": "Foto de Nicolas Moreno — Software Engineer"
+      },
+      "mainEntityOfPage": { "@id": "https://nicolasmoreno.dev/#profilepage" },
       "birthDate": "1999-04-06",
       "nationality": { "@type": "Country", "name": "Brasil" },
       "knowsLanguage": ["pt-BR", "en"],
@@ -263,9 +274,13 @@
       "@type": "ProfilePage",
       "@id": "https://nicolasmoreno.dev/#profilepage",
       "url": "https://nicolasmoreno.dev/",
+      "name": "Nicolas Moreno | Software Engineer",
+      "description": "Software Engineer Senior com experiência em Golang, NestJS, NodeJS, TypeScript, React e Docker.",
       "inLanguage": "pt-BR",
+      "dateModified": "2026-05-15",
       "isPartOf": { "@id": "https://nicolasmoreno.dev/#website" },
-      "mainEntity": { "@id": "https://nicolasmoreno.dev/#person" }
+      "mainEntity": { "@id": "https://nicolasmoreno.dev/#person" },
+      "primaryImageOfPage": { "@id": "https://nicolasmoreno.dev/#person" }
     }
   </script>
 </head>
@@ -737,7 +752,6 @@
     <p data-lang="en">&copy; 2026 Nicolas Moreno · Software Engineer · Contagem/MG</p>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 
 </html>

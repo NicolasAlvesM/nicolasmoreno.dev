@@ -1,0 +1,16 @@
+{
+  "id": "https://nicolasmoreno.dev/",
+  "name": "Nicolas Moreno — Desenvolvedor Fullstack",
+  "short_name": "Nicolas Moreno",
+  "description": "Portfólio de Nicolas Moreno — Desenvolvedor Fullstack Pleno com experiência em Golang, NestJS, React, Docker e cloud.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "browser"],
+  "background_color": "#E6E6E6",
+  "theme_color": "#003DBD",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/public/favicon.ico", "sizes": "48x48", "type": "image/x-icon" }
+  ]
+}

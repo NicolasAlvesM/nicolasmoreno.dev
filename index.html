@@ -1,28 +1,91 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-lang="pt-BR">
 
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO -->
+  <title>Nicolas Moreno | Software Engineer — Golang, NestJS, React</title>
+  <meta name="description" content="Nicolas Moreno — Software Engineer Senior com experiência em Golang, NestJS, NodeJS, TypeScript, React e Docker. Microserviços, CI/CD e cloud. Contagem/MG.">
+  <meta name="author" content="Nicolas Moreno">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://nicolasmoreno.dev/">
+
+  <!-- Language / locale -->
+  <link rel="alternate" hreflang="pt-BR" href="https://nicolasmoreno.dev/">
+  <link rel="alternate" hreflang="x-default" href="https://nicolasmoreno.dev/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Nicolas Moreno">
+  <meta property="og:title" content="Nicolas Moreno | Software Engineer">
+  <meta property="og:description" content="Software Engineer Senior — Golang, NestJS, React, Docker, microserviços e cloud. Contagem/MG.">
+  <meta property="og:url" content="https://nicolasmoreno.dev/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://nicolasmoreno.dev/public/profile.webp">
+  <meta property="og:image:width" content="207">
+  <meta property="og:image:height" content="207">
+  <meta property="og:image:alt" content="Foto de Nicolas Moreno — Software Engineer">
+  <meta property="profile:first_name" content="Nicolas">
+  <meta property="profile:last_name" content="Moreno">
+  <meta property="profile:username" content="NicolasAlvesM">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Nicolas Moreno | Software Engineer">
+  <meta name="twitter:description" content="Software Engineer Senior — Golang, NestJS, React, Docker, microserviços e cloud.">
+  <meta name="twitter:image" content="https://nicolasmoreno.dev/public/profile.webp">
+  <meta name="twitter:image:alt" content="Foto de Nicolas Moreno — Software Engineer">
+
+  <!-- Icons / PWA -->
+  <link rel="icon" type="image/x-icon" href="public/favicon.ico">
+  <link rel="manifest" href="public/site.webmanifest">
+  <meta name="theme-color" content="#E6E6E6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+  <meta name="application-name" content="Nicolas Moreno">
+  <meta name="apple-mobile-web-app-title" content="Nicolas Moreno">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- Performance: fonts + LCP image preload -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <meta charset="UTF-8">
-  <link rel="icon" type="image/ico" href="public/favicon.ico">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;1,400&display=swap"
-    rel="stylesheet">
-  <title>Nicolas Moreno Desenvolvedor Fullstack</title>
-  <meta name="description" content="Nicolas Moreno Desenvolvedor Fullstack">
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="preload" as="image" type="image/webp" href="public/profile.webp" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Sitemap discovery -->
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": "https://nicolasmoreno.dev/#person",
       "name": "Nicolas Moreno",
       "givenName": "Nicolas",
       "familyName": "Moreno",
-      "jobTitle": "Desenvolvedor Fullstack",
-      "url": "https://nicolasmoreno.dev",
-      "description": "Nicolas Moreno Desenvolvedor Fullstack",
-      "image": "https://nicolasmoreno.dev/public/profile.webp",
+      "jobTitle": "Software Engineer",
+      "url": "https://nicolasmoreno.dev/",
+      "description": "Software Engineer Senior com experiência em Golang, NestJS, NodeJS, TypeScript, React e Docker.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://nicolasmoreno.dev/public/profile.webp",
+        "contentUrl": "https://nicolasmoreno.dev/public/profile.webp",
+        "width": 207,
+        "height": 207,
+        "caption": "Foto de Nicolas Moreno — Software Engineer"
+      },
+      "mainEntityOfPage": { "@id": "https://nicolasmoreno.dev/#profilepage" },
+      "birthDate": "1999-04-06",
+      "nationality": { "@type": "Country", "name": "Brasil" },
+      "knowsLanguage": ["pt-BR", "en"],
+      "worksFor": { "@type": "Organization", "name": "MagaluPay" },
       "sameAs": [
         "https://www.linkedin.com/in/nicolasmorenoalves/",
         "https://github.com/NicolasAlvesM"
@@ -36,29 +99,34 @@
         "addressCountry": "BR"
       },
       "knowsAbout": [
-        "Golang", "NestJS", "NodeJS", "Typescript", "SQL", "NoSQL",
-        "HTML", "CSS", "Javascript", "ReactJS", "React Native", "Cypress",
-        "Docker", "CI/CD", "Github Actions", "Jenkins", "Microserviços", "Cloud"
-      ],
+          "Golang", "Node", "NestJS", "React", "Tailwind", "Redux", "MUI", "HTMX", "jQuery", "Cordova", "Flutter", "PHP", "CodeIgniter", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Prisma", "RabbitMQ", "Docker", "Docker Compose", "Nginx", "PM2", "Vitest", "Cypress", "MSW", "Datadog", "GitHub Actions", "Jenkins", "LLM Vision", "AI Integration"
+        ],
       "skills": [
-        "Golang", "NestJS", "NodeJS", "TypeScript", "SQL", "NoSQL",
-        "HTML", "CSS", "JavaScript", "ReactJS", "React Native", "Cypress",
-        "Docker", "CI/CD", "GitHub Actions", "Jenkins", "Microserviços", "Cloud"
-      ],
-      "hasOccupation": [
+          "Golang", "Node", "NestJS", "React", "Tailwind", "Redux", "MUI", "HTMX", "jQuery", "Cordova", "Flutter", "PHP", "CodeIgniter", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Prisma", "RabbitMQ", "Docker", "Docker Compose", "Nginx", "PM2", "Vitest", "Cypress", "MSW", "Datadog", "GitHub Actions", "Jenkins", "LLM Vision", "AI Integration"
+        ],
+      "experience": [
         {
-          "@type": "Occupation",
-          "name": "Desenvolvedor Fullstack Pleno",
-          "worksFor": {
+          "@type": "EmploymentHistory",
+          "title": "Software Engineer Senior",
+          "employer": {
             "@type": "Organization",
-            "name": "MagaluPay - Credito Express"
+            "name": "MagaluPay"
           },
           "startDate": "2024-10"
         },
         {
-          "@type": "Occupation",
-          "name": "Desenvolvedor Fullstack Pleno",
-          "worksFor": {
+          "@type": "EmploymentHistory",
+          "title": "Software Engineer",
+          "employer": {
+            "@type": "Organization",
+            "name": "OFX Fácil"
+          },
+          "startDate": "2024-01"
+        },
+        {
+          "@type": "EmploymentHistory",
+          "title": "Software Engineer Senior",
+          "employer": {
             "@type": "Organization",
             "name": "Vcodes"
           },
@@ -66,9 +134,9 @@
           "endDate": "2024-10"
         },
         {
-          "@type": "Occupation",
-          "name": "Desenvolvedor Fullstack Pleno",
-          "worksFor": {
+          "@type": "EmploymentHistory",
+          "title": "Software Engineer Senior",
+          "employer": {
             "@type": "Organization",
             "name": "Planetfone"
           },
@@ -76,9 +144,9 @@
           "endDate": "2023-09"
         },
         {
-          "@type": "Occupation",
-          "name": "Desenvolvedor Fullstack",
-          "worksFor": {
+          "@type": "EmploymentHistory",
+          "title": "Software Engineer",
+          "employer": {
             "@type": "Organization",
             "name": "Planetfone"
           },
@@ -86,14 +154,64 @@
           "endDate": "2023-02"
         },
         {
-          "@type": "Occupation",
-          "name": "Desenvolvedor Fullstack",
-          "worksFor": {
+          "@type": "EmploymentHistory",
+          "title": "Software Engineer",
+          "employer": {
             "@type": "Organization",
             "name": "Chammas Engenharia"
           },
           "startDate": "2020-12",
           "endDate": "2021-12"
+        }
+      ],
+      "hasOccupation": [
+        {
+          "@type": "Occupation",
+          "name": "Software Engineer Senior",
+          "occupationLocation": {
+            "@type": "Organization",
+            "name": "MagaluPay - Credito Express"
+          }
+        },
+        {
+          "@type": "Occupation",
+          "name": "Software Engineer",
+          "occupationLocation": {
+            "@type": "Organization",
+            "name": "OFX Fácil"
+          }
+        },
+        {
+          "@type": "Occupation",
+          "name": "Software Engineer Senior",
+          "occupationLocation": {
+            "@type": "Organization",
+            "name": "Vcodes"
+          }
+        },
+        {
+          "@type": "Occupation",
+          "name": "Software Engineer Senior",
+          "occupationLocation": {
+            "@type": "Organization",
+            "name": "Planetfone"
+          }
+        },
+        {
+          "@type": "Occupation",
+          "name": "Software Engineer",
+          "occupationLocation": {
+            "@type": "Organization",
+            "name": "Planetfone"
+          }
+        },
+        {
+          "@type": "Occupation",
+          "name": "Software Engineer",
+          "occupationLocation": {
+            "@type": "Organization",
+            "name": "Chammas Engenharia"
+          }
         }
       ],
       "alumniOf": [
@@ -136,57 +254,92 @@
       ]
     }
   </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://nicolasmoreno.dev/#website",
+      "url": "https://nicolasmoreno.dev/",
+      "name": "Nicolas Moreno",
+      "inLanguage": "pt-BR",
+      "author": { "@id": "https://nicolasmoreno.dev/#person" },
+      "publisher": { "@id": "https://nicolasmoreno.dev/#person" }
+    }
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "@id": "https://nicolasmoreno.dev/#profilepage",
+      "url": "https://nicolasmoreno.dev/",
+      "name": "Nicolas Moreno | Software Engineer",
+      "description": "Software Engineer Senior com experiência em Golang, NestJS, NodeJS, TypeScript, React e Docker.",
+      "inLanguage": "pt-BR",
+      "dateModified": "2026-05-15",
+      "isPartOf": { "@id": "https://nicolasmoreno.dev/#website" },
+      "mainEntity": { "@id": "https://nicolasmoreno.dev/#person" },
+      "primaryImageOfPage": { "@id": "https://nicolasmoreno.dev/#person" }
+    }
+  </script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main"><span data-lang="pt-BR">Ir para o conteúdo</span><span data-lang="en">Skip to content</span></a>
   <header>
     <div class="header-container">
-      <h2>&lt;Nicolas Moreno/&gt;</h2>
-      <button id="theme-toggle" aria-label="Theme">
-        <span class="theme-toggle-thumb">
-          <svg id="moon-icon" class="theme-icon" viewBox="0 0 16 16" fill="currentColor">
-            <path
-              d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z" />
-          </svg>
-          <svg id="sun-icon" class="theme-icon" viewBox="0 0 16 16" fill="currentColor">
-            <path
-              d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z" />
-          </svg>
-        </span>
-      </button>
+      <a href="/" class="header-brand" aria-current="page">&lt;Nicolas Moreno/&gt;</a>
+      <div class="header-actions">
+        <button id="lang-toggle" aria-label="Switch language" type="button">
+          <span data-lang="pt-BR">EN</span><span data-lang="en">PT</span>
+        </button>
+        <button id="theme-toggle" aria-label="Alternar tema claro/escuro">
+          <span class="theme-toggle-thumb">
+            <svg id="moon-icon" class="theme-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path
+                d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z" />
+            </svg>
+            <svg id="sun-icon" class="theme-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path
+                d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z" />
+            </svg>
+          </span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- Hero Section -->
     <section class="hero">
       <div class="hero-text">
-        <span class="greeting">👏 Olá, seja bem vind@!</span>
-        <h1>Meu nome é <span>Nicolas Moreno</span></h1>
-        <span class="role">Desenvolvedor Fullstack</span>
+        <span class="greeting"><span data-lang="pt-BR">👏 Olá, seja bem vind@!</span><span data-lang="en">👏 Hello, welcome!</span></span>
+        <h1><span data-lang="pt-BR">Meu nome é</span><span data-lang="en">My name is</span> <span>Nicolas Moreno</span></h1>
+        <span class="role"><span data-lang="pt-BR">Software Engineer</span><span data-lang="en">Software Engineer</span></span>
         <div class="hero-buttons">
           <a href="Nicolas_Moreno_A._Medeiros.pdf" download="CV - Nicolas Moreno" class="button">
-            Download CV
+            <span data-lang="pt-BR">Download CV</span><span data-lang="en">Download CV</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
+              stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
               <polyline points="7 10 12 15 17 10" />
               <line x1="12" y1="15" x2="12" y2="3" />
             </svg>
           </a>
-          <a target="_blank" href="https://wa.me/05531983634531" id="whatsapp" aria-label="Whatsapp"
+          <a target="_blank" rel="noopener" href="https://wa.me/5531983634531" id="whatsapp" aria-label="Enviar mensagem no WhatsApp"
             class="icon-button outlined">
             <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="24" width="24"
-              xmlns="http://www.w3.org/2000/svg">
+              xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path
                 d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z">
               </path>
             </svg>
           </a>
-          <a target="_blank" href="mailto:contato@nicolasmoreno.dev" id="mail" aria-label="Mail"
+          <a href="mailto:contato@nicolasmoreno.dev" id="mail" aria-label="Enviar e-mail para contato@nicolasmoreno.dev"
             class="icon-button outlined">
             <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" height="24" width="24"
-              xmlns="http://www.w3.org/2000/svg">
+              xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path fill="none" d="M0 0h24v24H0z"></path>
               <path
                 d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V8l8 5 8-5v10zm-8-7L4 6h16l-8 5z">
@@ -198,409 +351,354 @@
 
       <div class="hero-profile">
         <div class="avatar">
-          <img src="public/profile.webp" alt="imagem de Nicolas Moreno">
+          <img src="public/profile.webp" alt="Foto de Nicolas Moreno, Software Engineer" width="207" height="207" fetchpriority="high">
         </div>
         <div class="profile-info">
-          <span><strong>Idade:</strong> <span id="age">25</span> anos</span>
-          <span><strong>Localidade:</strong> Contagem/MG</span>
+          <span><strong><span data-lang="pt-BR">Idade:</span><span data-lang="en">Age:</span></strong> <span id="age">25</span> <span data-lang="pt-BR">anos</span><span data-lang="en">years</span></span>
+          <span><strong><span data-lang="pt-BR">Localidade:</span><span data-lang="en">Location:</span></strong> Contagem/MG</span>
         </div>
-        <div class="social-icons">
-          <a href="https://www.linkedin.com/in/nicolasmorenoalves/" target="_blank" title="LinkedIn">
+        <nav class="social-icons" aria-label="Redes sociais">
+          <a id="linkedin" href="https://www.linkedin.com/in/nicolasmorenoalves/" target="_blank" rel="noopener me" aria-label="Perfil de Nicolas Moreno no LinkedIn">
             <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="32" width="32"
-              xmlns="http://www.w3.org/2000/svg">
+              xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path
                 d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z">
               </path>
             </svg>
           </a>
-          <a href="https://github.com/NicolasAlvesM" target="_blank" title="GitHub">
+          <a id="github" href="https://github.com/NicolasAlvesM" target="_blank" rel="noopener me" aria-label="Perfil de Nicolas Moreno no GitHub">
             <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 496 512" height="32" width="32"
-              xmlns="http://www.w3.org/2000/svg">
+              xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path
                 d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z">
               </path>
             </svg>
           </a>
-        </div>
+        </nav>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section class="skills-section">
-      <h2 class="section-title">Habilidades</h2>
-      <div class="skills-container">
-        <article class="skills-category">
-          <h3>Backend</h3>
-          <ul class="skills-list">
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>Golang</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>NestJS</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>NodeJS</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>Typescript</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>SQL</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>NoSQL</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-          </ul>
-        </article>
-
-        <article class="skills-category">
-          <h3>Frontend</h3>
-          <ul class="skills-list">
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>HTML</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>CSS</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>Javascript</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>ReactJS</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>React Native</strong>
-                <span>Intermediário</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>Cypress</strong>
-                <span>Intermediário</span>
-              </div>
-            </li>
-          </ul>
-        </article>
-
-        <article class="skills-category">
-          <h3>DevOps</h3>
-          <ul class="skills-list">
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>Docker</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>CI/CD</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>Github Actions</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>Jenkins</strong>
-                <span>Intermediário</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>Microserviços</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-            <li>
-              <svg class="check-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16"
-                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
-                <path
-                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z">
-                </path>
-                <path
-                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z">
-                </path>
-              </svg>
-              <div>
-                <strong>Cloud</strong>
-                <span>Avançado</span>
-              </div>
-            </li>
-          </ul>
-        </article>
+    <!-- Summary Section -->
+    <section class="summary-section">
+      <h2 class="section-title"><span data-lang="pt-BR">Sobre</span><span data-lang="en">About</span></h2>
+      <div data-lang="pt-BR" class="summary-content">
+        <p>Software Engineer desde 2019, construindo aplicações web escaláveis e produtos digitais.</p>
+        <p>Atualmente na Luizalabs (Magalu), trabalho em soluções fintech que viabilizam operações financeiras de sellers (empréstimos, pagamentos, payouts e antecipação de recebíveis) e um ecossistema PIX completo para clientes PF e PJ, entregue via mini-apps integrados ao super app do Magalu.</p>
+        <p>Meu stack principal inclui Golang, NestJS, Node.js e React, com prática sólida em DevOps — pipelines CI/CD com GitHub Actions, Docker, Nginx e gestão de VPS. Entreguei projetos end-to-end em fintech, telemedicina, VPN e plataformas de comunicação, sempre com foco em qualidade de código, performance e deploys confiáveis.</p>
+        <p>Também construí e lancei o <a href="https://ofxfacil.com.br" target="_blank" rel="noopener">OFX Fácil</a>, plataforma que converte documentos financeiros de PDF para o formato OFX, simplificando a integração com softwares contábeis e financeiros — do desenvolvimento à infraestrutura em produção.</p>
+        <p>Confortável em metodologias ágeis (Scrum/Kanban), code reviews e colaboração entre times para entregar produtos que geram valor real ao negócio.</p>
+      </div>
+      <div data-lang="en" class="summary-content">
+        <p>Software Engineer since 2019, building scalable web applications and digital products.</p>
+        <p>Currently at Luizalabs (Magalu), working on fintech solutions that power seller financial operations (loans, payments, payouts, and receivables advances) and a full PIX ecosystem for individual and business customers, delivered through mini-apps integrated into Magalu's super app.</p>
+        <p>My core stack includes Golang, NestJS, Node.js, and React, with solid experience in DevOps practices — CI/CD pipelines with GitHub Actions, Docker, Nginx, and VPS management. I've delivered end-to-end projects across fintech, telemedicine, VPN, and communication platforms, always with a focus on code quality, performance, and reliable deployments.</p>
+        <p>I also built and launched <a href="https://ofxfacil.com.br" target="_blank" rel="noopener">OFX Fácil</a>, a platform that converts financial documents from PDF to OFX format, simplifying integration with accounting and financial management software, handling the entire lifecycle from development to production infrastructure.</p>
+        <p>Comfortable working with agile methodologies (Scrum/Kanban), conducting code reviews, and collaborating across teams to ship products that deliver real business value.</p>
       </div>
     </section>
 
     <!-- Qualifications Section -->
     <section class="qualifications">
-      <h2 class="section-title">Qualificações</h2>
+      <h2 class="section-title"><span data-lang="pt-BR">Qualificações</span><span data-lang="en">Qualifications</span></h2>
 
       <article class="qualification-category">
         <div class="qualification-header">
           <svg class="qualification-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24"
-            height="24" width="24" xmlns="http://www.w3.org/2000/svg">
+            height="24" width="24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path
               d="M20 6h-3V4c0-1.103-.897-2-2-2H9c-1.103 0-2 .897-2 2v2H4c-1.103 0-2 .897-2 2v11c0 1.103.897 2 2 2h16c1.103 0 2-.897 2-2V8c0-1.103-.897-2-2-2zm-5-2v2H9V4h6zM8 8h12v3H4V8h4zM4 19v-6h6v2h4v-2h6l.001 6H4z">
             </path>
           </svg>
-          <h3>Experiências</h3>
+          <h3><span data-lang="pt-BR">Experiências</span><span data-lang="en">Experience</span></h3>
         </div>
 
         <div class="qualification-item">
-          <strong>Desenvolvedor Fullstack Pleno - MagaluPay</strong>
+          <strong><span data-lang="pt-BR">Software Engineer Pleno - MagaluPay</span><span data-lang="en">Pleno Software Engineer - MagaluPay</span></strong>
           <div class="qualification-details">
             <span>Credito Express</span>
             <span>
-              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon">
+              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon" aria-hidden="true">
                 <path
                   d="M3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7v2H5a2 2 0 0 0-2 2zm16 14H5V8h14z" />
               </svg>
-              Out 2024 - Atual
+              <span data-lang="pt-BR">Out 2024 - Atual</span><span data-lang="en">Oct 2024 - Present</span>
             </span>
+          </div>
+          <div data-lang="pt-BR">
+            <p class="qualification-description">Atuação no braço fintech do Magalu (Luizalabs), construindo soluções que atendem milhões de clientes via mini-apps integrados aos super apps Magalu (PF) e Empresas (PJ).</p>
+            <ul class="qualification-highlights">
+              <li>PIX (atual): jornada completa — envio/recebimento, copia-cola, QR Code, gestão de chaves (registro, portabilidade, reivindicação).</li>
+              <li>Pagamentos agendados, transferências recorrentes e Pix Automático.</li>
+              <li>Fluxo MED (Mecanismo Especial de Devolução) para disputa de fraudes.</li>
+              <li>Arquitetura multi-adapter ponte WebView ↔ SDKs nativos, com autenticação compartilhada e roteamento de chamadas via camada mobile.</li>
+              <li>Monitoria em produção com Datadog RUM (session replay, errors, analytics) e cobertura de testes acima de 90%.</li>
+              <li>Seller Portal (anterior): plataforma de gestão de empréstimos, pagamentos, payouts e antecipação de recebíveis para sellers do marketplace Magalu.</li>
+            </ul>
+          </div>
+          <div data-lang="en">
+            <p class="qualification-description">Developer in Magalu's fintech arm (Luizalabs), shipping mini-app solutions used by millions across the Magalu consumer (PF) and business (PJ) super apps.</p>
+            <ul class="qualification-highlights">
+              <li>PIX (current): full journey — send/receive, copy-paste and QR code transfers, key management (registration, portability, claims).</li>
+              <li>Scheduled payments, recurring transfers, and Pix Automático (automatic recurring payments).</li>
+              <li>MED (Special Return Mechanism) flow for fraud dispute resolution.</li>
+              <li>Multi-adapter architecture bridging WebView ↔ native SDKs, with shared session/auth and API calls routed through the mobile layer.</li>
+              <li>Production monitoring with Datadog RUM (session replay, errors, analytics) and 90%+ test coverage.</li>
+              <li>Seller Portal (prior): management platform for loans, payments, payouts, and receivables advances for Magalu marketplace sellers.</li>
+            </ul>
+          </div>
+          <div class="skill-badges-row">
+            <span class="skill-badges-label">Stack</span>
+            <ul class="skill-badges">
+              <li class="skill-badge">NestJS</li>
+              <li class="skill-badge">PostgreSQL</li>
+              <li class="skill-badge">Redis</li>
+              <li class="skill-badge">RabbitMQ</li>
+              <li class="skill-badge">Prisma</li>
+              <li class="skill-badge">Datadog</li>
+              <li class="skill-badge">React</li>
+              <li class="skill-badge">Tailwind</li>
+              <li class="skill-badge">Vitest</li>
+              <li class="skill-badge">MSW</li>
+            </ul>
           </div>
         </div>
 
         <div class="qualification-item">
-          <strong>Desenvolvedor Fullstack Pleno</strong>
+          <strong><span data-lang="pt-BR">Software Engineer - OFX Fácil</span><span data-lang="en">Software Engineer - OFX Fácil</span></strong>
+          <div class="qualification-details">
+            <span>OFX Fácil</span>
+            <span>
+              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon" aria-hidden="true">
+                <path
+                  d="M3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7v2H5a2 2 0 0 0-2 2zm16 14H5V8h14z" />
+              </svg>
+              <span data-lang="pt-BR">Jan 2024 - Atual</span><span data-lang="en">Jan 2024 - Present</span>
+            </span>
+          </div>
+          <div data-lang="pt-BR">
+            <p class="qualification-description">Construí e lancei o <a href="https://ofxfacil.com.br" target="_blank" rel="noopener">OFX Fácil</a>, plataforma freemium que converte documentos financeiros (PDF/Excel) para o formato OFX, simplificando integração com softwares contábeis. Desenvolvedor único em todo o stack.</p>
+            <ul class="qualification-highlights">
+              <li>Sistema multi-serviço em Go: REST API (Chi v5), frontend Templ, 150+ parsers de extratos bancários e microserviço dedicado de OCR (Tesseract + pipeline concorrente).</li>
+              <li>Frontend SSR em TanStack Start (TailwindCSS, TanStack Query, tabelas virtualizadas e undo/redo em lote).</li>
+              <li>Pipeline de extração de texto em 3 estágios: pdftotext → OCR → fallback Gemini Vision (premium).</li>
+              <li>Integração Asaas (cartão e Pix) com ciclo de vida de assinaturas via webhooks, em planos Free, Premium e Enterprise.</li>
+              <li>OAuth multi-provedor (Google, Facebook, Microsoft) + auth JWT com verificação e reset de senha.</li>
+              <li>Features enterprise: licenciamento por assento, gestão de membros e auditoria.</li>
+              <li>Infra em VPS Debian: PostgreSQL 17.4, Redis, Nginx, systemd e CI/CD GitHub Actions; cobertura de testes ≥ 90% nos módulos core via Vitest.</li>
+            </ul>
+          </div>
+          <div data-lang="en">
+            <p class="qualification-description">Built and launched <a href="https://ofxfacil.com.br" target="_blank" rel="noopener">OFX Fácil</a>, a freemium platform that converts financial documents (PDF/Excel) into OFX format for accounting software integration. Sole developer across the full stack.</p>
+            <ul class="qualification-highlights">
+              <li>Multi-service system in Go: REST API (Chi v5), Templ HTML frontend, 150+ bank statement layout parsers, and a dedicated OCR microservice (Tesseract + concurrent worker pipeline).</li>
+              <li>TanStack Start SSR frontend with TailwindCSS, TanStack Query, virtualized tables, and batch undo/redo for transaction editing.</li>
+              <li>3-stage PDF text extraction pipeline: pdftotext → OCR microservice → Gemini Vision API fallback (premium users).</li>
+              <li>Asaas payment gateway integration (credit card + PIX) with webhook-driven subscription lifecycle across Free, Premium, and Enterprise plans.</li>
+              <li>Multi-provider OAuth (Google, Facebook, Microsoft) alongside JWT-based email/password auth with verification and password reset.</li>
+              <li>Enterprise features: seat-based team licensing, member management, organization dashboards, and audit logging.</li>
+              <li>Debian VPS with PostgreSQL 17.4, Redis, Nginx, systemd, and GitHub Actions CI/CD; 90% test coverage on core frontend modules via Vitest.</li>
+            </ul>
+          </div>
+          <div class="skill-badges-row">
+            <span class="skill-badges-label">Stack</span>
+            <ul class="skill-badges">
+              <li class="skill-badge">Golang</li>
+              <li class="skill-badge">PostgreSQL</li>
+              <li class="skill-badge">Redis</li>
+              <li class="skill-badge">LLM Vision</li>
+              <li class="skill-badge">AI Integration</li>
+              <li class="skill-badge">Docker</li>
+              <li class="skill-badge">Docker Compose</li>
+              <li class="skill-badge">Nginx</li>
+              <li class="skill-badge">GitHub Actions</li>
+              <li class="skill-badge">React</li>
+              <li class="skill-badge">HTMX</li>
+              <li class="skill-badge">Tailwind</li>
+              <li class="skill-badge">Vitest</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="qualification-item">
+          <strong><span data-lang="pt-BR">Software Engineer Pleno</span><span data-lang="en">Pleno Software Engineer</span></strong>
           <div class="qualification-details">
             <span>Vcodes</span>
             <span>
-              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon">
+              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon" aria-hidden="true">
                 <path
                   d="M3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7v2H5a2 2 0 0 0-2 2zm16 14H5V8h14z" />
               </svg>
-              Out 2023 - Out 2024
+              <span data-lang="pt-BR">Out 2023 - Out 2024</span><span data-lang="en">Oct 2023 - Oct 2024</span>
             </span>
+          </div>
+          <div data-lang="pt-BR">
+            <p class="qualification-description">Atuei como desenvolvedor full stack em duas plataformas de revenda — telemedicina e VPN — responsável tanto pelo backend (NestJS, PostgreSQL, Redis, Bull) quanto pelo frontend (React, Tailwind).</p>
+            <ul class="qualification-highlights">
+              <li>Telemedicina: sistema de revenda multi-nível, controle de conta baseado em créditos, integração com a plataforma IXER e fluxos automatizados de pagamento via Mercado Livre e Asaas.</li>
+              <li>VPN: cadastro simplificado com e-mail temporário e pagamentos em cripto via NowPayments.io, viabilizando onboarding anônimo.</li>
+              <li>Deploys em VPS, pipelines CI/CD em GitHub Actions e orquestração de serviços em produção com PM2.</li>
+            </ul>
+          </div>
+          <div data-lang="en">
+            <p class="qualification-description">Full stack developer on two reseller platforms — telemedicine and VPN — responsible for backend (NestJS, PostgreSQL, Redis, Bull) and frontend (React, Tailwind CSS).</p>
+            <ul class="qualification-highlights">
+              <li>Telemedicine: multi-level reseller management, credit-based account control, integration with the IXER telemedicine platform, and automated payment flows via Mercado Livre and Asaas.</li>
+              <li>VPN: privacy-focused features — simplified registration, temporary email, and crypto payments via NowPayments.io for anonymous onboarding.</li>
+              <li>VPS deployments, CI/CD pipelines on GitHub Actions, and production process management with PM2.</li>
+            </ul>
+          </div>
+          <div class="skill-badges-row">
+            <span class="skill-badges-label">Stack</span>
+            <ul class="skill-badges">
+              <li class="skill-badge">NestJS</li>
+              <li class="skill-badge">PostgreSQL</li>
+              <li class="skill-badge">Redis</li>
+              <li class="skill-badge">Docker</li>
+              <li class="skill-badge">PM2</li>
+              <li class="skill-badge">GitHub Actions</li>
+              <li class="skill-badge">React</li>
+              <li class="skill-badge">Tailwind</li>
+            </ul>
           </div>
         </div>
 
         <div class="qualification-item">
-          <strong>Desenvolvedor Fullstack Pleno</strong>
+          <strong><span data-lang="pt-BR">Software Engineer Pleno</span><span data-lang="en">Pleno Software Engineer</span></strong>
           <div class="qualification-details">
             <span>Planetfone</span>
             <span>
-              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon">
+              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon" aria-hidden="true">
                 <path
                   d="M3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7v2H5a2 2 0 0 0-2 2zm16 14H5V8h14z" />
               </svg>
-              Mar 2023 - Set 2023
+              <span data-lang="pt-BR">Mar 2023 - Set 2023</span><span data-lang="en">Mar 2023 - Sep 2023</span>
             </span>
+          </div>
+          <div data-lang="pt-BR">
+            <p class="qualification-description">Reescrita da API principal em NestJS, code reviews, deploys, e manutenção dos apps Android/iOS em Flutter e Cordova.</p>
+            <ul class="qualification-highlights">
+              <li>Reescrita da API principal em NestJS, com revisão de código, resolução de conflitos e merges de PRs.</li>
+              <li>Manutenção e atualização dos apps mobile (Flutter/Cordova).</li>
+              <li>Otimizações de performance e dockerização do projeto.</li>
+              <li>Integração de novos canais de comunicação no projeto de chat.</li>
+            </ul>
+          </div>
+          <div data-lang="en">
+            <p class="qualification-description">Rewrote the main API in NestJS, conducted code reviews, managed deploys, and maintained Android/iOS apps in Flutter and Cordova.</p>
+            <ul class="qualification-highlights">
+              <li>Rewrote the main API using NestJS, with code reviews, conflict resolution, and PR merges.</li>
+              <li>Maintained and updated Android/iOS applications (Flutter / Cordova).</li>
+              <li>Performance optimizations and dockerization of the project.</li>
+              <li>Integrated new communication channels into the chat project.</li>
+            </ul>
+          </div>
+          <div class="skill-badges-row">
+            <span class="skill-badges-label">Stack</span>
+            <ul class="skill-badges">
+              <li class="skill-badge">Node</li>
+              <li class="skill-badge">PHP</li>
+              <li class="skill-badge">NestJS</li>
+              <li class="skill-badge">CodeIgniter</li>
+              <li class="skill-badge">PostgreSQL</li>
+              <li class="skill-badge">MySQL</li>
+              <li class="skill-badge">Docker</li>
+              <li class="skill-badge">Jenkins</li>
+              <li class="skill-badge">React</li>
+              <li class="skill-badge">Tailwind</li>
+              <li class="skill-badge">Redux</li>
+              <li class="skill-badge">Flutter</li>
+              <li class="skill-badge">Cordova</li>
+              <li class="skill-badge">jQuery</li>
+            </ul>
           </div>
         </div>
 
         <div class="qualification-item">
-          <strong>Desenvolvedor Fullstack</strong>
+          <strong><span data-lang="pt-BR">Software Engineer</span><span data-lang="en">Software Engineer</span></strong>
           <div class="qualification-details">
             <span>Planetfone</span>
             <span>
-              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon">
+              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon" aria-hidden="true">
                 <path
                   d="M3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7v2H5a2 2 0 0 0-2 2zm16 14H5V8h14z" />
               </svg>
-              Set 2022 - Fev 2023
+              <span data-lang="pt-BR">Set 2022 - Fev 2023</span><span data-lang="en">Sep 2022 - Feb 2023</span>
             </span>
+          </div>
+          <div data-lang="pt-BR">
+            <p class="qualification-description">Reformulação do sistema de chat integrado ao WhatsApp, resolvendo problemas de performance e evoluindo o produto.</p>
+            <ul class="qualification-highlights">
+              <li>Definição de especificações e desenvolvimento de novas features no chat.</li>
+              <li>Correção de bugs e melhorias de performance.</li>
+            </ul>
+          </div>
+          <div data-lang="en">
+            <p class="qualification-description">Revamped the chat system integrated with WhatsApp, addressing performance issues and evolving the product.</p>
+            <ul class="qualification-highlights">
+              <li>Defined project specifications and developed new chat features.</li>
+              <li>Bug fixes and performance improvements.</li>
+            </ul>
+          </div>
+          <div class="skill-badges-row">
+            <span class="skill-badges-label">Stack</span>
+            <ul class="skill-badges">
+              <li class="skill-badge">Node</li>
+              <li class="skill-badge">PHP</li>
+              <li class="skill-badge">NestJS</li>
+              <li class="skill-badge">CodeIgniter</li>
+              <li class="skill-badge">PostgreSQL</li>
+              <li class="skill-badge">MySQL</li>
+              <li class="skill-badge">Docker</li>
+              <li class="skill-badge">Jenkins</li>
+              <li class="skill-badge">React</li>
+              <li class="skill-badge">Tailwind</li>
+              <li class="skill-badge">Redux</li>
+              <li class="skill-badge">Flutter</li>
+              <li class="skill-badge">Cordova</li>
+              <li class="skill-badge">jQuery</li>
+            </ul>
           </div>
         </div>
 
         <div class="qualification-item">
-          <strong>Desenvolvedor Fullstack</strong>
+          <strong><span data-lang="pt-BR">Software Engineer</span><span data-lang="en">Software Engineer</span></strong>
           <div class="qualification-details">
             <span>Chammas Engenharia</span>
             <span>
-              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon">
+              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon" aria-hidden="true">
                 <path
                   d="M3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7v2H5a2 2 0 0 0-2 2zm16 14H5V8h14z" />
               </svg>
-              Dez de 2020 - Dez de 2021
+              <span data-lang="pt-BR">Dez de 2020 - Dez de 2021</span><span data-lang="en">Dec 2020 - Dec 2021</span>
             </span>
+          </div>
+          <div data-lang="pt-BR">
+            <p class="qualification-description">Desenvolvimento de features, correção de bugs e cobertura E2E.</p>
+            <ul class="qualification-highlights">
+              <li>Desenvolvimento de novas features (React/Node).</li>
+              <li>Correção de bugs.</li>
+              <li>Testes E2E automatizados com Cypress.</li>
+            </ul>
+          </div>
+          <div data-lang="en">
+            <p class="qualification-description">Feature development, bug fixes and end-to-end test coverage.</p>
+            <ul class="qualification-highlights">
+              <li>Built new features (React / Node).</li>
+              <li>Bug fixes.</li>
+              <li>Automated E2E tests with Cypress.</li>
+            </ul>
+          </div>
+          <div class="skill-badges-row">
+            <span class="skill-badges-label">Stack</span>
+            <ul class="skill-badges">
+              <li class="skill-badge">Node</li>
+              <li class="skill-badge">MongoDB</li>
+              <li class="skill-badge">Docker</li>
+              <li class="skill-badge">React</li>
+              <li class="skill-badge">MUI</li>
+              <li class="skill-badge">Redux</li>
+              <li class="skill-badge">Cypress</li>
+            </ul>
           </div>
         </div>
       </article>
@@ -608,47 +706,52 @@
       <article class="qualification-category">
         <div class="qualification-header">
           <svg class="qualification-icon" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24"
-            height="24" width="24" xmlns="http://www.w3.org/2000/svg">
+            height="24" width="24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path
               d="M19 2.01H6c-1.206 0-3 .799-3 3v14c0 2.201 1.794 3 3 3h15v-2H6.012C5.55 19.998 5 19.815 5 19.01c0-.101.009-.191.024-.273.112-.575.583-.717.987-.727H20c.018 0 .031-.009.049-.01H21V4.01c0-1.103-.897-2-2-2zm0 14H5v-11c0-.806.55-.988 1-1h7v7l2-1 2 1v-7h2v12z">
             </path>
           </svg>
-          <h3>Educação</h3>
+          <h3><span data-lang="pt-BR">Educação</span><span data-lang="en">Education</span></h3>
         </div>
 
         <div class="qualification-item">
-          <strong>Bacharelado em Sistemas de Informação</strong>
+          <strong><span data-lang="pt-BR">Bacharelado em Sistemas de Informação</span><span data-lang="en">Bachelor's in Information Systems</span></strong>
           <div class="qualification-details">
             <span>Centro Universitário Una (Una Contagem)</span>
             <span>
-              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon">
+              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon" aria-hidden="true">
                 <path
                   d="M3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7v2H5a2 2 0 0 0-2 2zm16 14H5V8h14z" />
               </svg>
-              Ago 2019 -
+              <span data-lang="pt-BR">Ago 2019 -</span><span data-lang="en">Aug 2019 -</span>
             </span>
           </div>
         </div>
 
         <div class="qualification-item">
-          <strong>Técnico em Automação Industrial</strong>
+          <strong><span data-lang="pt-BR">Técnico em Automação Industrial</span><span data-lang="en">Technical Degree in Industrial Automation</span></strong>
           <div class="qualification-details">
             <span class="bachelor-degree">Instituo Federal de Educação, Ciência e Tecnologia de Minas Gerais
               (IFMG)</span>
             <span>
-              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon">
+              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="calendar-icon" aria-hidden="true">
                 <path
                   d="M3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7v2H5a2 2 0 0 0-2 2zm16 14H5V8h14z" />
               </svg>
-              Fev 2015 - Dez 2018
+              <span data-lang="pt-BR">Fev 2015 - Dez 2018</span><span data-lang="en">Feb 2015 - Dec 2018</span>
             </span>
           </div>
         </div>
       </article>
     </section>
+
   </main>
 
-  <script src="script.js"></script>
+  <footer>
+    <p data-lang="pt-BR">&copy; 2026 Nicolas Moreno · Software Engineer · Contagem/MG</p>
+    <p data-lang="en">&copy; 2026 Nicolas Moreno · Software Engineer · Contagem/MG</p>
+  </footer>
+
 </body>
 
 </html>
